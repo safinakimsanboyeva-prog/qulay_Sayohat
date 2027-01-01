@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qulay Sayohat | Sayohatingizni rejalashtiring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">✈ Qulay Sayohat</a>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#joylar">Yo‘nalishlar</a>
+        <a href="#hisob">Xarajatlar</a>
+        <a href="#bron">Safar rejalash</a>
+    </nav>
+</header>
+
+<!-- BOSH SAHIFA -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">DUNYONI KASHF ETISH VAQTI!</p>
+
+        <h1>Orzuyingizdagi sayohatni biz bilan rejalashtiring</h1>
+
+        <p>
+            Yangi mamlakatlar, go‘zal shaharlar va unutilmas
+            taassurotlar. Barchasi bir platformada.
+        </p>
+
+        <a href="#joylar" class="main-btn">Sayohatni boshlash</a>
+    </div>
+</section>
+
+<!-- YO'NALISHLAR -->
+<section class="section" id="joylar">
+    <div class="section-title">
+        <p>YANGI MANZILLAR</p>
+        <h2>Ommabop yo‘nalishlar</h2>
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Shahar yoki davlat nomini yozing..."
+        >
+    </div>
+
+    <div class="destinations" id="destinationList">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800" alt="Istanbul">
+            <div class="card-info">
+                <h3>Istanbul</h3>
+                <p>🇹🇷 Turkiya</p>
+                <span>Tarix va zamonaviylik uyg‘unligi</span>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800" alt="Dubai">
+            <div class="card-info">
+                <h3>Dubay</h3>
+                <p>🇦🇪 Birlashgan Arab Amirliklari</p>
+                <span>Hashamat va ajoyib arxitektura</span>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+            <div class="card-info">
+                <h3>Parij</h3>
+                <p>🇫🇷 Fransiya</p>
+                <span>San'at va romantika shahri</span>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800" alt="London">
+            <div class="card-info">
+                <h3>London</h3>
+                <p>🇬🇧 Buyuk Britaniya</p>
+                <span>Tarixiy va zamonaviy shahar</span>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800" alt="Tokyo">
+            <div class="card-info">
+                <h3>Tokio</h3>
+                <p>🇯🇵 Yaponiya</p>
+                <span>Texnologiya va an'analar</span>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800" alt="New York">
+            <div class="card-info">
+                <h3>Nyu-York</h3>
+                <p>🇺🇸 AQSH</p>
+                <span>Imkoniyatlar shahri</span>
+            </div>
+        </div>
+
+    </div>
+    <p id="noResults" class="no-results" hidden>Bu nomdagi manzil topilmadi.</p>
+</section>
+
+<!-- XARAJATLAR -->
+<section class="section calculator" id="hisob">
+    <div class="section-title">
+        <p>OLDINDAN REJALASHTIRING</p>
+        <h2>Sayohat xarajatlari kalkulyatori</h2>
+    </div>
+
+    <div class="calculator-box">
+        <label>Yo‘nalish</label>
+        <select id="city">
+            <option value="Istanbul">Istanbul</option>
+            <option value="Dubai">Dubay</option>
+            <option value="Paris">Parij</option>
+            <option value="London">London</option>
+            <option value="Tokyo">Tokio</option>
+            <option value="New York">Nyu-York</option>
+        </select>
+
+        <label>Sayohatchilar soni</label>
+        <input type="number" id="people" min="1" max="20" value="1">
+
+        <label>Necha kun sayohat qilasiz?</label>
+        <input type="number" id="days" min="1" max="90" value="5">
+
+        <button type="button" class="main-btn" id="calculateBtn">
+            Xarajatni hisoblash
+        </button>
+
+        <div id="result" class="result"></div>
+
+        <p class="small-note">
+            Eslatma: ko‘rsatilgan narxlar namunaviy hisob-kitobdir,
+            haqiqiy bron narxlari emas.
+        </p>
+    </div>
+</section>
+
+<!-- SAFAR REJALASHTIRISH -->
+<section class="section booking-section" id="bron">
+    <div class="section-title">
+        <p>SAFARINGIZNI BOSHLANG</p>
+        <h2>Sayohat rejangizni yuboring</h2>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+        <label>Ismingiz</label>
+        <input type="text" name="name" placeholder="Ismingizni kiriting" required>
+
+        <label>Email manzilingiz</label>
+        <input type="email" name="email" placeholder="example@gmail.com" required>
+
+        <label>Qaysi shaharga bormoqchisiz?</label>
+        <select name="city" required>
+            <option value="">Shaharni tanlang</option>
+            <option>Istanbul</option>
+            <option>Dubay</option>
+            <option>Parij</option>
+            <option>London</option>
+            <option>Tokio</option>
+            <option>Nyu-York</option>
+        </select>
+
+        <label>Sayohat sanasi</label>
+        <input type="date" name="date" id="travelDate" required>
+
+        <label>Qo‘shimcha ma'lumot</label>
+        <textarea name="message" placeholder="Sayohatingiz haqida yozing..."></textarea>
+
+        <button type="submit" class="main-btn">Rejani yuborish</button>
+
+        <p id="formMessage"></p>
+    </form>
+</section>
+
+<footer>
+    <h2>✈ Qulay Sayohat</h2>
+    <p>Sayohat qilishni osonlashtiramiz.</p>
+    <p>© 2026 Qulay Sayohat. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
